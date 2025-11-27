@@ -1,0 +1,5 @@
+{
+  "name": "UP-RERA Verification Assistant",
+  "description": "An intelligent document-scanning assistant to extract, validate, and verify UP-RERA registration numbers from images of housing project documents.",
+  "requestFramePermissions": []
+}
